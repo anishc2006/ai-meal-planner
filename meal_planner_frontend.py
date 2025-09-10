@@ -53,7 +53,7 @@ def reset_app():
     st.rerun()
 
 questions = [
-    ("calories", "So, What will be daily calorie intake? "
+    ("calories", "So, What will be your daily calorie intake? "
     "(Don't know your calories? Just enter your age, weight, height, gender, and goal (lose, maintain, or gain) and I'll compute it for you.)"),
     ("macros", "Please enter your macros in grams(protein/carbs/fats) in this format (40/40/20) :"),
     ("restrictions", "Any dietary restrictions?"),
@@ -126,3 +126,4 @@ if st.session_state.meal_plan:
     st.success("✨ Your meal plan is ready above!")
     if st.button("🔄 Start Over", use_container_width=True):
         reset_app()
+
